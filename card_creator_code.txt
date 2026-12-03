@@ -244,6 +244,3 @@ if mode == "Single card":
     single_card_page()
 else:
     team_page()
-
-=== requirements.txt ===
-streamlit
